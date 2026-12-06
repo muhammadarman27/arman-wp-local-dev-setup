@@ -1,0 +1,11 @@
+/*
+Theme Name:   GeneratePress Child
+Template:     generatepress
+Description:  Child theme with custom hooks and styles
+Author:       Muhammad Arman
+Version:      1.0.0
+Text Domain:  generatepress-child
+*/
+
+.reading-time { color:#666; font-size:14px; margin-bottom:10px; }
+.arman-footer { text-align:center; padding:14px; background:#1e293b; color:#fff; }
